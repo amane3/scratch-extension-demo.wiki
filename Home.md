@@ -56,5 +56,6 @@ HiFive1 under Tools → Board.<br>
 
    Right-click the COM port and select Properties.<br>
    Click the Port Settings tab and click Advanced.<br>
+   Change **lower Port number to higher port number** or **higher port number to lower port number**.  
 
    Then, please try again.
