@@ -35,7 +35,7 @@ HiFive1 under Tools → Board.<br>
 
 
 ## 2. Upload sketch(.ino)
-   -Select /dev/ttyUSB1 under Tool → Port.
+   -Select /dev/ttyUSB1 under Tool → Port.<br>
    -Copy code below and paste to Arduino IDE<br>
    https://github.com/amane3/scratch-extension-demo/blob/master/led-control-hifive1.ino
  
