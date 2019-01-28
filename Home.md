@@ -48,7 +48,10 @@ HiFive1 under Tools → Board.<br>
 ## 4. Try extension blocks for hifive1.
    -Access link below and try to use extension blocks.<br>
    https://scratchx.org/?url=https://amane3.github.io/scratch-extension-demo/src/extension_demo_hifive1.js
-   
+   If it doesn't move to extension page automatically, please click "Open Extension URL" and paste 
+
+   `https://amane3.github.io/scratch-extension-demo/src/extension_demo_hifive1.js`
+
    -If it doesn't work, please try changing COM port ordering. **There are two USB serial ports**<br>
    Open the Device Manager by pressing the Windows Key + R. Type “devmgmt.msc” and press Enter.<br>
    Expand the Ports (COM & LPT) section.<br>
