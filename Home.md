@@ -1,4 +1,4 @@
-# How to use it with Hifive1.
+# How to use extension with Hifive1.
 
 ## 1. Install Arduino IDE
    -Prepare for connecting Hifive1 to PC<br>
